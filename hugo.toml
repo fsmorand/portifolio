@@ -1,0 +1,37 @@
+baseURL = 'https://felipe-morand.dev/'
+languageCode = 'pt-br'
+title = 'Felipe Morand | Portfólio de Cibersegurança'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = "dark"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+[params.profileMode]
+  enabled = true
+  title = "Felipe Morand"
+  subtitle = "Portfólio de Cibersegurança | Home Lab, Writeups e Projetos"
+  imageUrl = ""
+  imageWidth = 120
+  imageHeight = 120
+  imageTitle = ""
+  buttons = [
+    { name = "Writeups & Projetos", url = "posts/" },
+    { name = "Sobre mim", url = "about/" }
+  ]
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Writeups"
+  url = "posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "about"
+  name = "Sobre"
+  url = "about/"
+  weight = 20
